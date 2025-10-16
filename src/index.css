@@ -1,0 +1,160 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+
+*{
+  font-family: Poppins, sans-serif;
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body{
+  background-color: white;
+}
+
+.parent{
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  /* height: 100vh; */
+}
+
+.card{
+  background-color: white;
+  height: 370px;
+  width: 355px !important;
+  border-radius: 30px;
+  box-shadow: 0 10px 20px rgba(0,0,0,0.2);
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  align-items: center;
+  padding: 30px;
+}
+
+.top{
+  display: flex;
+  flex-direction: column;
+  /* gap: 10px; */
+  width: 100%;
+  justify-content: space-between;
+}
+
+.first{
+  display: flex;
+  justify-content: space-between;
+  background-color: white;
+  align-items: center;
+  width: 100%;
+  margin-bottom: 20px;
+}
+
+.first img{
+  height: 55px;
+  width: 55px;
+  padding: 5px;
+  display: flex;
+  align-items: center;
+  background-color: white;
+  border: 1px solid #cacaca;
+  border-radius: 50%;
+}
+
+.first button {
+  display: flex;
+  align-items: center;
+  font-size: 12px;
+  font-weight: 500;
+  gap: 3px;
+  color: #969696;
+  border: 1px solid #cacaca;
+  background-color: white;
+  padding: 2px 8px;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+.second h3{
+  font-size: 20px;
+  font-weight: 500;
+  color: #2b2b2b;
+  margin-bottom: 3px;
+}
+
+.second h3 span{
+  color: #969696;
+  font-size: 11px;
+  font-weight: 400;
+}
+
+.second h2{
+  font-size: 18px;
+  font-weight: 600;
+  color: #2b2b2b;
+  margin-bottom: 8px;
+}
+
+.second button{
+  background-color: #EEEEEE;
+  border: none;
+  border-radius: 8px;
+  padding: 3px 10px;
+  font-size: 12px;
+  font-weight: 500;
+}
+
+.divider {
+  border: none;
+  border-top: 2px solid #EEEEEE; /* black line */
+  width: 100%;
+  margin-top: 30px;
+}
+
+.third{
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  width: 100%;  
+}
+
+.price{
+  margin: 0;
+  padding: 0;
+}
+
+.price h4{
+  font-size: 18px;
+  font-weight: 600;
+  color: #2b2b2b;
+}
+
+.price span{
+  color: #969696;
+  font-size: 11px;
+  font-weight: 400;
+  display: block;
+}
+
+.btn button {
+  background-color: #2b2b2b;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  padding: 5px 15px;
+  font-size: 13px;
+  font-weight: 500;
+  cursor: pointer;
+}
+
+.cards-wrapper {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 34px;
+  padding: 35px;
+}
+
+.card {
+  background: #fff;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+  /* padding: 16px; */
+}
